@@ -1,0 +1,5 @@
+# Copy this file to terraform.tfvars for AWS phase 1.
+
+aws_region     = "us-west-2"
+uc_bucket_name = "dbx-agents-iac"
+uc_prefix      = "uc/"
